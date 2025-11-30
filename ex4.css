@@ -1,0 +1,44 @@
+table{
+    padding: 10px 0;
+    margin: auto;
+}
+h3{
+   border-bottom: 1px solid red;
+}
+.icon{
+    display: inline-block;
+    width: 60px;
+    height: 60px;
+    transform: rotate(45deg);
+    line-height: 60px;
+    vertical-align: middle;
+    border:1px solid rgb(185, 191, 207);
+
+}
+#icon1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 60px;
+    transform: rotate(-45deg);
+    color:rgb(245, 106, 106);
+}
+div{
+    margin: 10px;
+    margin-top:-55px;
+    margin-left: 10px;
+    width: 250px;
+}
+.div2{
+    padding: 10px 0;
+    margin-left: 30px;
+}
+h5{
+    font-weight: bold;
+    font-size: 15px;
+}
+p{
+    font-size: 13px;
+    color    :rgb(185, 191, 207);
+    
+}
